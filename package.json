@@ -1,0 +1,18 @@
+{
+  "name": "fullstackopenfrontendtestnotes",
+  "version": "1.0.0",
+  "description": "playwright test for notes project",
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "playwright test",
+    "test:report": "playwright show-report",
+    "test:ui": "playwright test --ui"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.58.2",
+    "@types/node": "25.3.0"
+  }
+}
